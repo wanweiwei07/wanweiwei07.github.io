@@ -28,7 +28,7 @@ author_profile: true
 Alumni
 =====
  * Past students
-    * [Liang Qin]() (Ph.D. course 2024.4-, Lab automation (Organoid)) -> Midea Central Research Institute / CRC
+    * [Liang Qin](https://crlqinliang.github.io/) (Ph.D. course 2024.4-, Lab automation (Organoid)) -> Midea Central Research Institute / CRC
     * [Yuan Gao](https://photon26.github.io/) (Master 2019.4-2021.3, Ph.D. 2021.4-2026.3, Tactile sensors) SAST
     * [Tatsuki Nishimura](https://tatsukinishimura.github.io/angular-mypage/) (Master 2024.4-2026.3, Mobile manipulation) Tier-4
     * [Ryousuke Nakagawa](https://nakagawa0717.github.io/homepage_1/index.html) (Master 2024.4-2026.3, Lab automation) KHI
