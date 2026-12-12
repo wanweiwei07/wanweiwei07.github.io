@@ -7,7 +7,6 @@ author_profile: true
  * PhD candidates:
     * [Junbo Zhang](https://wanweiwei07.github.io/people/) (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Dynamic catching
     * [Bowen Yu](https://wanweiwei07.github.io/people/) (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Soft hand
-    * [Chi Yin (Jimmy) Chen](https://wanweiwei07.github.io/people/) (Master 2021.10-2023.09, Ph.D. Candidate 2023.10-) -> HRI
     * [Liang Qin]() (Ph.D. Candidate 2024.4-) -> Lab automation (Organoid)
     * [Jiarui Chang]() (Ph.D. Candidate 2024.10-) -> Lab automation (Agriculture)
     * [Yu Tang]() (Master 2023.4-2025.3, Ph.D. Candidate 2025.4-) -> Visual-motor learning
@@ -23,7 +22,7 @@ author_profile: true
  * Research students:
     * NA
  * Visiting professors:
-    * [Yidi Li](https://liyidi.github.io/) (Taiyuan University of Technology)
+    * NA
  * Visiting students:
     * Pachmayr Josef (Technical University of Munich)
          
@@ -43,6 +42,7 @@ Alumni
     * [Zhengtao Hu](http://huzhengtao.work/) (Ph.D. 2018.10-2022.3, Mechanical tool design for a general robot) -> Research assistant professor, Osaka University -> Shanghai University
     * [Taiki Moriyama](https://tkmrym.github.io/) (Master 2022.4-2024.3) -> NTT WEST
     * [Yusuke Hirao](https://hrhryusuke.github.io/homepage2/) (Master 2022.4-2024.3) -> Yasukawa
+    * Chi Yin (Jimmy) Chen (Master 2021.10-2023.09, Ph.D. course 2023.10-, HRI) -> [MUSE](https://www.muse-gr.com/)
     * [Kento Nakatsuru](https://kentonakatsuru.github.io/my-portfolio/) (Master 2021.4-2023.3, From human demonstration to robot motion) -> Daikin
     * [Yuuga Nakamura](https://yuuga744.github.io/homepage/) (Master 2021.4-2023.3, Gravitational manipulation)
     * Shogo Hayakawa (Master 2020.4-2022.3, Manipulating heavy objects using humanoid robots) -> Panasonic
@@ -57,6 +57,7 @@ Alumni
     * Kaidi Nie (Master 2017.4-2019.3, Hand design for precise manipulation) -> SONY
     * Zepei Wu (Research Student 2015.4-2016.3) -> Master student, Tokyo Metropolitan University
  * Past visiting professors
+    * [Yidi Li](https://liyidi.github.io/) (Taiyuan University of Technology)
     * [Zeqing Zhang](https://benjizhang.github.io/) (2024.8-2024.10) (Postdoctoral Researcher, The University of Hong Kong)
     * [Yanli Geng]() (2022.12.30-2023.12.27) (Associate Professor, Hebei Institute of Technology)
     * [Leiying He](https://www.researchgate.net/profile/Leiying-He-2) (2019.12-2020.3) (Assistant Professor, Zhejiang Sci-Tech University)
