@@ -1,0 +1,767 @@
+# Publications shown on /publications/ (newest first; order within a year is kept as written).
+# Fields: title, authors (comma-separated), venue, year, url, optional pages,
+# optional links (list of name/url, e.g. Video), optional highlights (awards etc., Markdown allowed, shown in red).
+
+- title: "Direction-Constrained Control for Efficient Physical Human-Robot Interaction Under Hierarchical Tasks"
+  authors: "Mengxin Xu, Jinyu Zhang, Weiwei Wan, Kensuke Harada, Hesheng Wang"
+  venue: "IEEE Transactions on Systems, Man, and Cybernetics: Systems"
+  year: 2026
+  url: "https://doi.org/10.1109/TSMC.2026.3717300"
+
+- title: "Learning to Selectively Push, Group, and Grasp for Multi-Object Delivery Using Diffusion Policies"
+  authors: "Takahiro Yonemaru, Weiwei Wan, Tatsuki Nishimura, Kensuke Harada"
+  venue: "IEEE Access"
+  year: 2026
+  url: "https://doi.org/10.1109/ACCESS.2026.3706114"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/t5rLCGbdZR0"
+
+- title: "Robotic Test Tube Rearrangement Using Combined Reinforcement Learning and Motion Planning in a Closed Loop"
+  authors: "Hao Chen, Yu Tang, Weiwei Wan, Masaki Matsushita, Jun Takahashi, Takeyuki Kotaka, Kensuke Harada"
+  venue: "International Journal of Robotics Research"
+  year: 2026
+  url: "https://doi.org/10.1177/02783649261430363"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/8iLUqkYvS-E"
+
+- title: "IKSel: Selecting Good Seed Joint Values for Fast Numerical Inverse Kinematics Iterations"
+  authors: "Xinyi Yuan, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2026
+  url: "https://doi.org/10.1109/TASE.2026.3659225"
+
+- title: "Learning from Planned Data to Improve Robotic Pick-and-Place Planning Efficiency"
+  authors: "Liang Qin, Weiwei Wan, Jun Takahashi, Ryo Negishi, Masaki Matsushita, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2026
+  url: "https://doi.org/10.1109/LRA.2025.3645512"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/TVdi3LClUP8"
+
+- title: "Designing a Bending Machine for Forming Maxillofacial Surgery Plates"
+  authors: "Bowen Yu, Weiwei Wan, Emiko Isomura, Kensuke Harada"
+  venue: "IEEE Access"
+  year: 2025
+  url: "https://doi.org/10.1109/ACCESS.2025.3644856"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/bv8QXULw7nI"
+
+- title: "Assembly Sequence Planning Considering Robotic Motion Costs and Multi-Operation Constraints"
+  authors: "Haruto Nagai, Weiwei Wan, Hiroki Suemoto, Kouichi Masaoka, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2025
+  url: "https://doi.org/10.1109/IROS60139.2025.11247540"
+
+- title: "Development of a Compact Tactile Sensor Using a Pinhole RGB Camera"
+  authors: "Yuan Gao, Shixin Zhang, Weiwei Wan, Bin Fang, Fuchun Sun, Kensuke Harada"
+  venue: "IEEE Sensors Journal"
+  year: 2025
+  url: "https://doi.org/10.1109/JSEN.2025.3604943"
+
+- title: "Zero-Shot Recognition of Test Tube Types by Automatically Collecting and Labeling RGB Data"
+  authors: "Yu Tang, Weiwei Wan, Hao Chen, Masaki Matsushita, Jun Takahashi, Takeyuki Kotaka, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2025
+  url: "https://ieeexplore.ieee.org/document/11067950"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/d1bhhW-p6P4"
+
+- title: "Bimanual Regrasp Planning and Control for Eliminating Object Pose Uncertainty"
+  authors: "Ryuta Nagahama, Weiwei Wan, Zhengtao Hu, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2025
+  url: "https://ieeexplore.ieee.org/document/11037521"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/edUbqBvzLCU"
+
+- title: "Development of a Miniature Photometric Vision-Based Tactile Sensor"
+  authors: "Yuan Gao, Shixin Zhang, Weiwei Wan, Bin Fang, Fuchun Sun, Kensuke Harada"
+  venue: "IEEE Sensors Journal"
+  year: 2024
+  url: "https://ieeexplore.ieee.org/document/10670000"
+
+- title: "NBV/NBC Planning Considering Confidence Obtained from Shape Completion Learning"
+  authors: "Ruishuang Liu, Chuan Li, Weiwei Wan, Jia Pan, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2024
+  url: "https://ieeexplore.ieee.org/document/10414169"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/QK22YEZGX-M"
+
+- title: "Reducing Uncertainty Using Placement and Regrasp Planning on a Triangular Corner Fixture"
+  authors: "Zhengtao Hu, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2024
+  url: "https://ieeexplore.ieee.org/document/10013092"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/KIlFgAAuF8c"
+  highlights:
+    - "IEEE Transactions on Automation Science and Engineering Best Paper Award"
+
+- title: "Integrating a Manual Pipette into a Collaborative Robot Manipulator for Flexible Liquid Dispensing"
+  authors: "Junbo Zhang, Weiwei Wan, Nobuyuki Tanaka, Miki Fujita, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2023
+  url: "https://ieeexplore.ieee.org/abstract/document/10328844"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=QU8uzNsG83I"
+
+- title: "Automatically Prepare Training Data for YOLO Using Robotic In-Hand Observation and Synthesis"
+  authors: "Hao Chen, Weiwei Wan, Masaki Matsushita, Takeyuki Kotaka, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2023
+  url: "https://ieeexplore.ieee.org/document/10239212"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=zIRgfZjHBDg"
+
+- title: "TAMP for 3D Curving – A Low-Payload Robot Arm Works Aside a Bending Machine to Curve High-Stiffness Metal Wires"
+  authors: "Ruishuang Liu, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2023
+  url: "https://ieeexplore.ieee.org/abstract/document/10214022"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=u3PL-W4Xhjo"
+
+- title: "Implicit Contact-Rich Manipulation Planning for a Manipulator with Insufficient Payload"
+  authors: "Kento Nakatsuru, Weiwei Wan, Kensuke Harada"
+  venue: "Robotic Intelligence and Automation"
+  year: 2023
+  url: "https://arxiv.org/pdf/2302.13212.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=F00ySWoMV_Q"
+
+- title: "In-Hand Pose Estimation Using Hand-Mounted RGB Cameras and Visuotactile Sensors"
+  authors: "Yuan Gao, Shogo Matsuoka, Weiwei Wan, Takuya Kiyokawa, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Access"
+  year: 2023
+  url: "https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10043666"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=2DNVzRrOgaw"
+
+- title: "Body Extension Using Two Mobile Manipulators"
+  authors: "Yusuke Hirao, Weiwei Wan, Dimitrios Kanoulas, Kensuke Harada"
+  venue: "Cyborg and Bionic Systems"
+  year: 2023
+  url: "https://doi.org/10.34133/cbsystems.0014"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=1fuNwEYStaM"
+
+- title: "A Dual-Arm Robot that Manipulates Heavy Plates Cooperatively with a Vacuum Lifter"
+  authors: "Shogo Hayakawa, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2022
+  url: "https://ieeexplore.ieee.org/document/9864147"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/w0Ls-PlXs3I"
+
+- title: "Obtaining an Object's 3D Model Using Dual-Arm Robotic Manipulation and Stationary Depth Sensing"
+  authors: "Sho Kobayashi, Weiwei Wan, Takuya Kiyokawa, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2022
+  url: "https://ieeexplore.ieee.org/document/9849487"
+
+- title: "Metal Wire Manipulation Planning for 3D Curving -- How a Low Payload Robot Can Use a Bending Machine to Bend Stiff Metal Wire"
+  authors: "Ruishuang Liu, Weiwei Wan, Emiko Tanaka Isomura, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2022
+  url: "https://arxiv.org/pdf/2203.04024"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/sp4KDs7oiEw"
+  highlights:
+    - "IEEE Robotics and Automation Society Japan Joint Chapter Young Award"
+
+- title: "Robotic Replacement for Disc Cutters in Tunnel Boring Machines"
+  authors: "Liang Du, Jianjun Yuan, Sheng Bao, Renming Guan, Weiwei Wan"
+  venue: "Automation in Construction"
+  year: 2022
+  url: "https://www.sciencedirect.com/science/article/pii/S0926580522002424"
+
+- title: "Planning to Build Block Structures with Unstable Intermediate States Using two Manipulators"
+  authors: "Hao Chen, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9663037"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/7ePD628eR1A"
+  highlights:
+    - "Reported by [IEEE Spectrum Video Friday](https://spectrum.ieee.org/automaton/robotics/robotics-hardware/video-friday-nasa-curiosity-mars-rover-panorama)"
+
+- title: "A Dual-arm Robot that Autonomously Lifts Up and Tumbles Heavy Plates Using Crane Pulley Blocks"
+  authors: "Shogo Hayakawa, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9590084"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=a-qzpcfUm6Y"
+
+- title: "Arranging Test Tubes in Racks Using Combined Task and Motion Planning"
+  authors: "Weiwei Wan, Takeyuki Kotaka, Kensuke Harada"
+  venue: "Robotics and Autonomous Systems"
+  year: 2021
+  url: "https://doi.org/10.1016/j.robot.2021.103918"
+  links:
+    - name: "Main Video"
+      url: "https://www.youtube.com/watch?v=abkVtdJqhII"
+    - name: "Side Video 1"
+      url: "https://www.youtube.com/watch?v=3aanBFHSdeE"
+    - name: "Side Video 2"
+      url: "https://www.youtube.com/watch?v=AwE7RqAZEpc"
+
+- title: "Robust Robotic 3D Drawing using Closed-loop Planning and Online Picked Pens"
+  authors: "Ruishuang Liu, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Robotics"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9570721"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=KBSWHh4RtW0"
+  highlights:
+    - "Reported by [IEEE Spectrum Video Friday](https://spectrum.ieee.org/automaton/robotics/robotics-hardware/video-friday-mesmer-humanoid-robot)"
+    - "IEEE Robotics and Automation Society Japan Joint Chapter Young Award"
+
+- title: "Four-Arm Collaboration: Two Dual-Arm Robots Work Together to Maneuver Tethered Tools"
+  authors: "Daniel Sanchez, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/ASME Transactions on Mechatronics"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9534689"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=GwHvEJqBaLE"
+  highlights:
+    - "Reported by [IEEE Spectrum Video Friday](https://spectrum.ieee.org/automaton/robotics/robotics-hardware/video-friday-mesmer-humanoid-robot)"
+
+- title: "A Mechanical Screwing Tool for 2-Finger Parallel Grippers -- Design, Optimization, and Manipulation Policies"
+  authors: "Zhengtao Hu, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "IEEE Transactions on Robotics"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9479756"
+  links:
+    - name: "Video 1"
+      url: "https://youtu.be/N9mZ-1_vSgs"
+    - name: "Video 2"
+      url: "https://youtu.be/mhUxUcTcOgU"
+
+- title: "Optimization-based Online Initialization and Calibration of Monocular Visual-Inertial Odometry Considering Spatial-Temporal Constraints"
+  authors: "Weibo Huang, Weiwei Wan, Hong Liu"
+  venue: "Sensors"
+  year: 2021
+  url: "https://www.mdpi.com/1424-8220/21/8/2673"
+
+- title: "Planning to Repose Long and Heavy Objects Considering a Combination of Regrasp and Constrained Drooping"
+  authors: "Mohamed Raessa, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "Assembly Automation"
+  year: 2021
+  url: "https://arxiv.org/pdf/2101.10163.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=Ywc5zGqX_CY"
+
+- title: "Planning to Flip Heavy Objects Considering Soft-Finger Contacts"
+  authors: "Mohamed Raessa, Weiwei Wan, Keisuke Koyama, Kensuke Harada"
+  venue: "International Journal of Automation Technology"
+  year: 2021
+  url: "https://www.fujipress.jp/ijat/au/ijate001500020158/"
+
+- title: "Contact Space Computation of Two-Finger Gravity Based Caging Grasps Security Measure"
+  authors: "Alon Shirizly, Elon D. Rimon, Weiwei Wan"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9309353"
+
+- title: "Planning Grasps with Suction Cups and Parallel Grippers Using Superimposed Segmentation of Object Meshes"
+  authors: "Weiwei Wan, Kensuke Harada, Fumio Kanehiro"
+  venue: "IEEE Transactions on Robotics"
+  year: 2021
+  url: "https://ieeexplore.ieee.org/document/9170578"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=sJ6qrl-MUqM"
+
+- title: "Integrating Combined Task and Motion Planning with Compliant Control"
+  authors: "Hao Chen, Juncheng Li, Weiwei Wan, Zhifeng Huang, Kensuke Harada"
+  venue: "International Journal of Intelligent Robotics and Applications"
+  year: 2020
+  url: "https://arxiv.org/pdf/2003.11707.pdf"
+  links:
+    - name: "Video 1"
+      url: "https://www.youtube.com/watch?v=somfm6s9GOA&t=1s"
+    - name: "Video 2"
+      url: "https://www.youtube.com/watch?v=gj-vFboBwxM"
+
+- title: "Human-in-the-loop Robotic Manipulation Planning for Collaborative Assembly"
+  authors: "Mohamed Raessa, Jimmy Chi Yin Chen, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2020
+  url: "https://arxiv.org/pdf/1909.11280.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=t_-89-N_RgM&t=24s"
+
+- title: "Tethered Tool Manipulation Planning with Cable Maneuvering"
+  authors: "Daniel Sanchez, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters (RAL with ICRA option)"
+  year: 2020
+  url: "https://ieeexplore.ieee.org/document/9001169"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=389fiZn16bY&t=7s"
+
+- title: "Planning an Efficient and Robust Base Sequence for a Mobile Manipulator Performing Multiple Pick-and-place Tasks"
+  authors: "Jingren Xu, Kensuke Harada, Weiwei Wan, Toshio Ueshiba, Yukiyasu Domae"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2020
+  url: "https://arxiv.org/pdf/2001.08042.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=qs1Q-TW0q1s"
+
+- title: "Robotic General Parts Feeder: Bin-picking, Regrasping, and Kitting"
+  authors: "Yukiyasu Domae, Akio Noda, Tatsuya Nagatani, Weiwei Wan"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2020
+  url: "https://ieeexplore.ieee.org/document/9197056"
+
+- title: "Geometric Characterization of Two-Finger Basket Grasps of 2-D Objects--Contact Space Formulation"
+  authors: "Elon Rimon, Florian Pokorny, Weiwei Wan"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2020
+  url: "https://ieeexplore.ieee.org/document/9196946"
+
+- title: "Towards Tethered Tool Manipulation Planning with the Help of a Tool Balancer"
+  authors: "Daniel Sanchez, Weiwei Wan, Kensuke Harada"
+  venue: "Robotics"
+  year: 2020
+  url: "https://www.mdpi.com/2218-6581/9/1/11"
+
+- title: "An Online Initialization and Self-Calibration Method for Stereo Visual-Inertial Odometry"
+  authors: "Weibo Huang, Hong Liu, Weiwei Wan"
+  venue: "IEEE Transactions on Robotics"
+  year: 2020
+  url: "https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9005206"
+
+- title: "Preparatory Manipulation Planning using Automatically Determined Single and Dual Arms"
+  authors: "Weiwei Wan, Kensuke Harada, Fumio Kanehiro"
+  venue: "IEEE Transactions on Industrial Informatics"
+  year: 2020
+  url: "https://arxiv.org/pdf/1812.03274.pdf"
+
+- title: "Re-posing Objects Considering Bipedal Stability Constraints: An Approach for Stability Preservation during Humanoid Manipulation"
+  authors: "Daniel Sanchez, Weiwei Wan, Fumio Kanehiro, Kensuke Harada"
+  venue: "International Journal of Humanoid Robotics"
+  year: 2019
+  url: "https://www.worldscientific.com/doi/10.1142/S021984362050005X"
+
+- title: "Survey of Optimal Motion Planning"
+  authors: "Yajue Yang, Jia Pan, Weiwei Wan"
+  venue: "IET Cyber Systems and Robotics"
+  year: 2019
+  url: "https://ieeexplore.ieee.org/document/8752572"
+
+- title: "Improved Trajectory Planning Method for Space Robot-System with Collision Prediction"
+  authors: "Yingjie Qian, Jianjun Yuan, Weiwei Wan"
+  venue: "Journal of Intelligent & Robotic Systems"
+  year: 2019
+  url: "https://link.springer.com/article/10.1007/s10846-019-01113-y"
+
+- title: "Combined Task and Motion Planning for a Dual-arm Robot to Use a Suction Cup Tool"
+  authors: "Hao Chen, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RAS International Conference on Humanoid Robots"
+  year: 2019
+  url: "https://arxiv.org/pdf/1909.00192.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=AaxNXT5DsuE"
+
+- title: "Dual-arm Assembly Planning Considering Gravitational Constraints"
+  authors: "Ryota Moriyama, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2019
+  url: "https://arxiv.org/pdf/1903.00646.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=6RzHA-haqfw&t=1s"
+
+- title: "Quickly Inserting Pegs into Uncertain Holes using Multi-view Images and Deep Network Trained on Synthetic Data"
+  authors: "Joshua Triyonoputro, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2019
+  url: "https://arxiv.org/pdf/1902.09157.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=dQx9OIBNdzk"
+
+- title: "Designing a Mechanical Tool for Robots with 2-Finger Parallel Grippers"
+  authors: "Zhengtao Hu, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2019
+  url: "https://arxiv.org/pdf/1902.09150.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=Kf4xix_RkCE"
+  highlights:
+    - "Reported by [IEEE Spectrum Video Friday](https://spectrum.ieee.org/automaton/robotics/robotics-hardware/video-friday-agility-robotics-humanoid-robot-digit-stroll-downtown)"
+    - "IEEE RAS JJC Young Award"
+
+- title: "Arm Manipulation Planning of Tethered Tools with the Help of a Tool Balancer"
+  authors: "Daniel Sanchez, Weiwei Wan, Kensuke Harada"
+  venue: "The 15th IFToMM World Congress"
+  year: 2019
+  url: "https://arxiv.org/pdf/1812.06296.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=uTIeeQMYwJ4"
+  highlights:
+    - "Best Paper Award Finalist"
+
+- title: "Teaching a Robot to Use Electric Tools with Regrasp Planning"
+  authors: "Mohamed Raessa, Daniel Sanchez, Weiwei Wan, Damien Petit, Kensuke Harada"
+  venue: "IET CAAI Transactions on Intelligent Technology"
+  year: 2019
+  url: "https://doi.org/10.1049/trit.2018.1062"
+  highlights:
+    - "Invited by CAAI, Fig.1 selected as the cover image of the issue"
+
+- title: "A Hand Combining Two Simple Grippers to Pick up and Arrange Objects for Assembly"
+  authors: "Kaidi Nie, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2019
+  url: "https://arxiv.org/abs/1809.04390"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/oNzOhRR1_zY"
+
+- title: "A Regrasp Planning Component for Object Reorientation"
+  authors: "Weiwei Wan, Higashi Igawa, Kensuke Harada, Hiromu Onda, Kazuyuki Nagata, Natsuki Yamanobe"
+  venue: "Autonomous Robots"
+  year: 2018
+  url: "https://drive.google.com/open?id=1LuZg22aZfHxxjPlSvZgU0TKCIGiDpb_C"
+
+- title: "A Double Jaw Hand Designed for Multi-object Assembly"
+  authors: "Joshua Triyonoputro, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RAS International Conference on Humanoid Robots"
+  year: 2018
+  url: "https://arxiv.org/pdf/1807.11345.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=o5b47JTD6Fs&t=10s"
+
+- title: "Regrasp Planning Considering Bipedal Stability Constraints"
+  authors: "Daniel Sanchez, Weiwei Wan, Kensuke Harada, Fumio Kanehiro"
+  venue: "IEEE/RAS International Conference on Humanoid Robots"
+  year: 2018
+  url: "https://arxiv.org/pdf/1810.06128"
+
+- title: "Experiments on Learning-based Industrial Bin-picking with Iterative Visual Recognition"
+  authors: "Kensuke Harada, Weiwei Wan, Tokuo Tsuji, Kohei Kikuchi, Kazuyuki Nagata, Hiromu Onda"
+  venue: "Industrial Robot: An International Journal"
+  year: 2018
+  url: "https://drive.google.com/open?id=1uapYpBDD0gTaz_rYVS9thBOhqOY1RZ4x"
+
+- title: "Regrasp Planning Using Stable Object Poses Supported by Complex Structures"
+  authors: "Jiayao Ma, Weiwei Wan, Kensuke Harada, Qiuguo Zhu, Hong Liu"
+  venue: "IEEE Transactions on Cognitive and Developmental Systems"
+  year: 2018
+  url: "https://drive.google.com/file/d/1Z2PS3fDUMeOTbeuLgdSzdthI1H5s9aY8/view?usp=sharing"
+
+- title: "An Adaptive Robotic Gripper with L-shape Fingers"
+  authors: "Kaidi Nie, Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2018
+  url: "https://drive.google.com/file/d/1Ofe7RkMsRjr2KZjAuzXuJAUaQWJ7Nf-4/view?usp=sharing"
+
+- title: "Deep Learning Scooping Motion using Bilateral Tele-operation"
+  authors: "Hitoe Ochi, Weiwei Wan, Yajue Yang, Natsuki Yamanobe, Jia Pan, Kensuke Harada"
+  venue: "IEEE International Conference on Advanced Robotics and Mechatronics"
+  year: 2018
+  url: "https://arxiv.org/pdf/1810.10414.pdf"
+  highlights:
+    - "Best Paper Award Finalist"
+
+- title: "A Brief Review of Affordance in Robotic Manipulation Research"
+  authors: "Natsuki Yamanobe, Weiwei Wan, Ixchel G. Ramirez-Alpizar, Damien Petit, Tokuo Tsuji, Shuichi Akizuki, Manabu Hashimoto, Kazuyuki Nagata, Kensuke Harada"
+  venue: "Advanced Robotics"
+  year: 2017
+  url: "http://www.tandfonline.com/doi/full/10.1080/01691864.2017.1394912?scroll=top&needAccess=true"
+
+- title: "Assembly Sequence Planning for Motion Planning"
+  authors: "Weiwei Wan, Kensuke Harada, Kazuyuki Nagata"
+  venue: "Assembly Automation"
+  year: 2017
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1UWd4dDJ6N0gtSjA/view?usp=sharing"
+
+- title: "A Survey of Robotic Caging and Its Applications"
+  authors: "Satoshi Makita, Weiwei Wan"
+  venue: "Advanced Robotics"
+  year: 2017
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1S1VTclFrdFU0OEk/view?usp=sharing"
+
+- title: "Multi-robot Object Transport via Robust Caging"
+  authors: "Weiwei Wan, Boxin Shi, Zijian Wang, Rui Fukui"
+  venue: "IEEE Transactions on Systems, Man, and Cybernetics"
+  year: 2017
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1WHd2NnUwYjV1TXM/view?usp=sharing"
+
+- title: "Regrasp Planning using 10,000s of Grasps"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2017
+  url: "https://arxiv.org/pdf/1705.09400.pdf"
+
+- title: "Teaching Robots to Do Object Assembly using Multi-modal 3D Vision"
+  authors: "Weiwei Wan, Feng Lu, Zepei Wu, Kensuke Harada"
+  venue: "Neurocomputing"
+  year: 2017
+  url: "http://www.sciencedirect.com/science/article/pii/S0925231217302497"
+
+- title: "Integrated Assembly and Motion Planning using Regrasp Graphs"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "Robotics and Biomimetics"
+  year: 2016
+  url: "https://rdcu.be/b58A3"
+
+- title: "Iterative Visual Recognition for Learning Based Randomized Bin-Picking"
+  authors: "Kensuke Harada, Weiwei Wan, Tokuo Tsuji, Kohei Kikuchi, Kazuyuki Nagata, Hiromu Onda"
+  venue: "International Symposium on Experimental Robotics"
+  year: 2016
+  url: "https://arxiv.org/abs/1608.00334"
+
+- title: "An Empirical Comparison Among the Effect of Different Supports in Sequential Robotic Manipulation"
+  authors: "Chao Cao, Weiwei Wan, Jia Pan, Kensuke Harada"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2016
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1bU9WeWlJZzd2cUU/view?usp=sharing"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/f62Tznlkyfo"
+  highlights:
+    - "IROS Travel Grant, IEEE Robotics and Automation Society"
+
+- title: "Efficient Planar Caging Test using Space Mapping"
+  authors: "Weiwei Wan, Rui Fukui"
+  venue: "IEEE Transactions on Automation Science and Engineering"
+  year: 2016
+  url: "http://ieeexplore.ieee.org/document/7747442/"
+
+- title: "Initial Experiments on Learning-based Randomized Bin-Picking Allowing Finger Contact with Neighboring Objects"
+  authors: "Kensuke Harada, Weiwei Wan, Tokuo Tsuji, Kohei Kikuchi, Kazuyuki Nagata, Hiromu Onda"
+  venue: "IEEE International Conference on Automation Science and Engineering"
+  year: 2016
+  url: "https://arxiv.org/abs/1607.02867"
+
+- title: "DoraPicker: An Autonomous Picking System for General Objects"
+  authors: "Hao Zhang, Dandan Zhou, Zhongfeng Qian, Zheng Wang, Weiwei Wan, Dinesh Manocha, Chonhyon Park, Tommy Hu, Chao Cao, Yibo Chen, Marco Chow, Jia Pan"
+  venue: "IEEE International Conference on Automation Science and Engineering"
+  year: 2016
+  url: "http://arxiv.org/pdf/1603.06317v1.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?time_continue=1&v=E-rI2hBMRpk"
+  highlights:
+    - "Technical Report of the Alibaba team @ Amazon Picking Challenge 2015"
+
+- title: "Achieving High Success Rate in Dual-arm Handover Using Large Number of Candidate Grasps, Handover Heuristics, and Hierarchical Search"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "Advanced Robotics"
+  year: 2016
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1TTVDd1pNNy05ZDA/view?usp=sharing"
+
+- title: "Integrated Single-arm Assembly and Manipulation Planning using Dynamic Regrasp Graphs"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "IEEE International Conference on Real-time Computing and Robotics"
+  year: 2016
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1c3ctNFdyaElIQzg/view?usp=sharing"
+  highlights:
+    - "Best Paper Award Finalist"
+
+- title: "Rope Caging and Grasping"
+  authors: "Tsz Ho Kwok, Weiwei Wan, Jia Pan, Charlie C.L. Wang, Jianjun Yuan, Kensuke Harada, Yong Chen"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2016
+  url: "https://drive.google.com/file/d/0BwDd_o19nPCEdnpYb1pIUkxRZnM/view?usp=sharing"
+  links:
+    - name: "Motivation"
+      url: "https://youtu.be/BDHYduBn34I"
+    - name: "Video"
+      url: "https://youtu.be/80Zhfz6KB9I"
+
+- title: "Analyzing the Utility of a Support Pin in Sequential Robotic Manipulation"
+  authors: "Chao Cao, Weiwei Wan, Jia Pan, Kensuke Harada"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2016
+  url: "http://arxiv.org/pdf/1512.04891v3.pdf"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=KD9KzS3bncU"
+  highlights:
+    - "Work Done by a Second-year Undergraduate Student"
+
+- title: "Developing and Comparing Single-arm and Dual-arm Regrasp"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "IEEE Robotics and Automation Letters"
+  year: 2016
+  url: "https://sites.google.com/site/weiweilab/20160104RAL_cmp.pdf?attredirects=0"
+  links:
+    - name: "Video 1 (Simulation)"
+      url: "https://www.youtube.com/watch?v=harO8D1glms"
+    - name: "Video 2 (Real-world Execution)"
+      url: "https://www.youtube.com/watch?v=yuCckdSzG2k"
+    - name: "Video 3 (Failure Highlights)"
+      url: "https://www.youtube.com/watch?v=6sp3a2QayrI"
+
+- title: "Reorientating Objects with a Gripping Hand and a Table Surface"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "IEEE/RAS International Conference on Humanoid Robots"
+  year: 2015
+  url: "https://drive.google.com/file/d/0Bwgh40s_zDJ1Z1UxUEJxU2d4dmc/view?usp=sharing"
+  links:
+    - name: "Video"
+      url: "https://youtu.be/Mlgl8BmvfPc"
+
+- title: "Divide-And-Conquer Manipulation Planning by Lazily Searching a Weighted Two-Layer Manipulation Graph"
+  authors: "Weiwei Wan, Kensuke Harada"
+  venue: "IEEE International Workshop on Advanced Robotics and its Social Impacts"
+  year: 2015
+  url: "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnx3ZWl3ZWlsYWJ8Z3g6MjYzYWJjMWMzN2U3MDMxNw"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=_1NgNh-PtyE"
+
+- title: "Optimizing the Parameters of Tilting Surfaces in Robotic Workcells"
+  authors: "Weiwei Wan, Earnest C. H. Cheung, Jia Pan, Kensuke Harada"
+  venue: "IEEE International Conference on Automation Science and Engineering"
+  year: 2015
+  url: "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnx3ZWl3ZWlsYWJ8Z3g6NTBiYjYwYmYwNDZmNWE1Nw"
+
+- title: "Improving Regrasp Algorithms to Analyze the Utility of Work Surfaces in a Workcell"
+  authors: "Weiwei Wan, Matthew T. Mason, Rui Fukui, Yasuo Kuniyoshi"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2015
+  url: "http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7139796"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=orir5XHdYko"
+
+- title: "Finger-position Optimization using Caging Qualities"
+  authors: "Weiwei Wan, Rui Fukui"
+  venue: "Signal Processing"
+  year: 2015
+  url: "http://www.sciencedirect.com/science/article/pii/S0165168415001474"
+
+- title: "A Robust Vision Module for Humanoid Robotic Ping-Pong Game"
+  authors: "Xiaopeng Chen, Qiang Huang, Weiwei Wan, Mingliang Zhou, Zhangguo Yu, Weimin Zhang, Awais Yasin, Han Bao, Fei Meng"
+  venue: "International Journal of Advanced Robotic Systems"
+  year: 2015
+  url: "http://journals.sagepub.com/doi/abs/10.5772/60406"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=DOstru_wvW0"
+
+- title: "Automated Construction System of Robot Locomotion and Operation Platform for Hazardous Environments - Basic System Design and Feasibility Study of Module Transferring and Connecting Motions"
+  authors: "Rui Fukui, Yuta Kato, Ryo Takahashi, Weiwei Wan, Masayuki Nakao"
+  venue: "Journal of Field Robotics"
+  year: 2014
+  url: "http://onlinelibrary.wiley.com/doi/10.1002/rob.21561/abstract"
+
+- title: "Design and Prototyping a Cable-driven Multi-stage Telescopic Arm for Mobile Surveillance Robots"
+  authors: "Jianjun Yuan, Weiwei Wan, Kaiwei Chen, Qi Fang, Weijun Zhang"
+  venue: "IEEE International Conference on Robotics and Biomimetics"
+  year: 2014
+  url: "https://docs.google.com/viewer?a=v&pid=sites&srcid=ZGVmYXVsdGRvbWFpbnx3ZWl3ZWlsYWJ8Z3g6MTY0MjllNDY3MDBkM2M3YQ"
+
+- title: "How to Manipulate Robustly an Object with Only one Actuator (An application of Caging)"
+  authors: "Weiwei Wan, Rui Fukui, Masamichi Shimosaka, Tomomasa Sato, Yasuo Kuniyoshi"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2013
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6696780&tag=1"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=1Ip42wAFtKQ"
+
+- title: "A New \"Grasping by Caging\" Solution by Using Eigen-shapes and Space Mapping"
+  authors: "Weiwei Wan, Rui Fukui, Masamichi Shimosaka, Tomomasa Sato, Yasuo Kuniyoshi"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2013
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6630779"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=ep9E8jGNOP0"
+  highlights:
+    - "IEEE RAS JJC Young Award"
+
+- title: "Design of Distributed End-effectors for Caging-specialized Manipulator (Design Concept and Development of Finger Component)"
+  authors: "Rui Fukui, Keita Kadowaki, Yamato Niwa, Weiwei Wan, Masamichi Shimosaka, Yasuo Kuniyoshi"
+  venue: "International Symposium on Experimental Robotics"
+  year: 2012
+  url: "http://www.ra-laboratory.com/r/publication/PDF/ISER2012-CagingManipulator.pdf"
+
+- title: "Cooperative Manipulation with Least Number of Robots via Robust Caging"
+  authors: "Weiwei Wan, Rui Fukui, Masamichi Shimosaka, Tomomasa Sato, Yasuo Kuniyoshi"
+  venue: "IEEE/ASME International Conference on Advanced Intelligent Mechatronics"
+  year: 2012
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6265923&tag=1"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=CJuD6NKIzBk"
+
+- title: "Grasping by Caging -- A Promising Tool to Deal with Uncertainty"
+  authors: "Weiwei Wan, Rui Fukui, Masamichi Shimosaka, Tomomasa Sato, Yasuo Kuniyoshi"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2012
+  pages: "5142-5149"
+  url: "http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&arnumber=6224676&contentType=Conference+Publications&searchField%3DSearch_All%26queryText%3Dgrasping+by+caging"
+  links:
+    - name: "Video"
+      url: "https://www.youtube.com/watch?v=1PeJavCusvA"
+
+- title: "On the Caging Region of a Third Finger with Object Boundary Clouds and Two Given Contact Positions"
+  authors: "Weiwei Wan, Rui Fukui, Masamichi Shimosaka, Tomomasa Sato, Yasuo Kuniyoshi"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2012
+  pages: "4154-4161"
+  url: "http://ieeexplore.ieee.org/xpl/articleDetails.jsp?reload=true&arnumber=6224801"
+
+- title: "A Dynamic Sub-goal Path Planner for Unpredictable Environments"
+  authors: "Hong Liu, Weiwei Wan"
+  venue: "IEEE International Conference on Robotics and Automation"
+  year: 2010
+  pages: "994-1001"
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5509324"
+
+- title: "Adaptive Replanning in Hard Changing Environments"
+  authors: "Hong Liu, Weiwei Wan"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2010
+  pages: "5912-5918"
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5652942"
+
+- title: "Collaboration of Spatial and Feature Attention for Visual Tracking"
+  authors: "Hong Liu, Weiwei Wan, Ying Shi"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2009
+  pages: "2985-2992"
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5354052&tag=1"
+
+- title: "Predictive Model for Path Planning using K-near Dynamic Bridge Builder and Inner Parzen Window"
+  authors: "Hong Liu, Ding Ding, Weiwei Wan"
+  venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+  year: 2008
+  pages: "2133-2138"
+  url: "http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=4650912"

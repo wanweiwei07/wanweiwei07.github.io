@@ -1,0 +1,33 @@
+/* ==========================================================================
+   PUBLICATIONS (/publications/, rendered from _data/publications.yml)
+   ========================================================================== */
+
+.pub-years {
+  font-size: $type-size-6;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.pub-list {
+  margin-top: 0.5em;
+}
+
+.pub-item {
+  margin-bottom: 0.6em;
+  line-height: 1.5;
+}
+
+.pub-link {
+  white-space: nowrap;
+}
+
+.pub-highlight {
+  color: $danger-color;
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}

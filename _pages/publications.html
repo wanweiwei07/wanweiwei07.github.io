@@ -1,0 +1,40 @@
+---
+layout: archive
+title: "Publications"
+permalink: /publications/
+author_profile: true
+---
+
+{% comment %}
+  Entries live in _data/publications.yml (newest first). Edit that file to add or change a paper.
+{% endcomment %}
+
+{% assign pubs = site.data.publications %}
+{% assign years = pubs | group_by: "year" %}
+
+<p>Selected publications. Go to <a href="https://researchmap.jp/weiweiwan">my ResearchMap</a> for a full list.</p>
+
+<p class="pub-years">
+  {% for group in years %}
+    <a href="#y{{ group.name }}">{{ group.name }}</a>{% unless forloop.last %} · {% endunless %}
+  {% endfor %}
+</p>
+
+{% for group in years %}
+  <h2 id="y{{ group.name }}" class="archive__subtitle">{{ group.name }}</h2>
+  <ul class="pub-list">
+    {% for pub in group.items %}
+      <li class="pub-item">
+        {{ pub.authors | replace: "Weiwei Wan", "<strong>Weiwei Wan</strong>" }},
+        {% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %},
+        <em>{{ pub.venue }}</em>,{% if pub.pages %} pp. {{ pub.pages }},{% endif %} {{ pub.year }}.
+        {% for link in pub.links %}
+          <a class="pub-link" href="{{ link.url }}">[{{ link.name }}]</a>
+        {% endfor %}
+        {% for highlight in pub.highlights %}
+          <span class="pub-highlight">({{ highlight | markdownify | remove: "<p>" | remove: "</p>" | strip }})</span>
+        {% endfor %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endfor %}
