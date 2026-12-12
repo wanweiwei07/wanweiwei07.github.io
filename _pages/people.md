@@ -7,7 +7,6 @@ author_profile: true
  * PhD candidates:
     * [Junbo Zhang](https://wanweiwei07.github.io/people/) (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Dynamic catching
     * [Bowen Yu](https://wanweiwei07.github.io/people/) (Master 2021.4-2023.3, Ph.D. Candidate 2023.4-) -> Soft hand
-    * [Liang Qin]() (Ph.D. Candidate 2024.4-) -> Lab automation (Organoid)
     * [Jiarui Chang]() (Ph.D. Candidate 2024.10-) -> Lab automation (Agriculture)
     * [Yu Tang]() (Master 2023.4-2025.3, Ph.D. Candidate 2025.4-) -> Visual-motor learning
     * [Xinyi Yuan](https://yuan-xinyi.github.io/) (Ph.D. Candidate 2025.04-) -> Learning for precise manipulation
@@ -29,6 +28,7 @@ author_profile: true
 Alumni
 =====
  * Past students
+    * [Liang Qin]() (Ph.D. course 2024.4-, Lab automation (Organoid)) -> Midea Central Research Institute / CRC
     * [Yuan Gao](https://photon26.github.io/) (Master 2019.4-2021.3, Ph.D. 2021.4-2026.3, Tactile sensors) SAST
     * [Tatsuki Nishimura](https://tatsukinishimura.github.io/angular-mypage/) (Master 2024.4-2026.3, Mobile manipulation) Tier-4
     * [Ryousuke Nakagawa](https://nakagawa0717.github.io/homepage_1/index.html) (Master 2024.4-2026.3, Lab automation) KHI
